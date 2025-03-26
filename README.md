@@ -5,7 +5,6 @@ A two-stage pipeline for generating stylized portraits using image captioning an
 ---
 
 ## Part 1: Image Captioning
-
 Generate captions for the CeleFaces100 dataset using BLIP or Phi models.
 
 ### Available Scripts
@@ -24,7 +23,6 @@ Generate captions for the CeleFaces100 dataset using BLIP or Phi models.
 ---
 
 ## Part 2: Stylized Image Generation
-
 ### Option 1: Text-to-Image
 
 Generate images from styled captions.
