@@ -10,7 +10,7 @@ This project is divided into two main parts:
 
 ---
 
-## 🖼️ Part 1: Image Captioning
+## Part 1: Image Captioning
 
 Generate captions for the CeleFaces100 dataset using BLIP or Phi models.
 
@@ -29,9 +29,9 @@ Generate captions for the CeleFaces100 dataset using BLIP or Phi models.
 
 ---
 
-## 🎨 Part 2: Stylized Image Generation
+## Part 2: Stylized Image Generation
 
-### 🔹 Option 1: Text-to-Image
+### Option 1: Text-to-Image
 
 Generate images from styled captions.
 
@@ -45,7 +45,7 @@ Generate images from styled captions.
 
 ---
 
-### 🔸 Option 2: Image-to-Image
+### Option 2: Image-to-Image
 
 Generate stylized versions of existing images using the style-enhanced captions.
 
