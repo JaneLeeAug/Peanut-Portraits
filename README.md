@@ -37,7 +37,6 @@ Generate images from styled captions.
 3. Run `stable_text_full.py` to generate images using the styled captions.  
    - **Make sure to set `input_file` and `output_file` correctly.**
 
----
 
 ### Option 2: Image-to-Image
 
