@@ -5,7 +5,7 @@ A two-stage pipeline for generating stylized portraits using image captioning an
 ---
 
 ## Part 1: Image Captioning
-Generate captions for the CeleFaces100 dataset using BLIP or Phi models.
+Generate captions for the flickr30 and mscoco_2014_5k_test_image_text_retrievald ataset using BLIP and Phi models.
 
 ### Available Scripts
 
@@ -57,8 +57,3 @@ Generate stylized versions of existing images using the style-enhanced captions.
 - Transformers (HuggingFace)  
 - Diffusers  
 - Other dependencies listed in `requirements.txt`
-
-Install with:
-
-```bash
-pip install -r requirements.txt
