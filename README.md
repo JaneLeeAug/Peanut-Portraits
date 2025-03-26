@@ -4,12 +4,6 @@ A two-stage pipeline for generating stylized portraits using image captioning an
 
 ---
 
-## 📌 Project Structure
-
-This project is divided into two main parts:
-
----
-
 ## Part 1: Image Captioning
 
 Generate captions for the CeleFaces100 dataset using BLIP or Phi models.
